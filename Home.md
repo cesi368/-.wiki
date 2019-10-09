@@ -150,6 +150,7 @@ touchUp(x0, y0)
 os.execute(&#34;input mouse tap x y&#34;)，其中 x y 为坐标值 
 os.execute(&#34;input mouse swipe x1 y1 x2 y2&#34;)--滑动，x1，y1为滑动初始坐标，x2，y2为滑动结束坐标 
 如果以上命令还是不生效可以用下面的 API 方法代替 mouse 进行尝试：
+      
       keyboard  
       joystick  
       touchnavigation  
