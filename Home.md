@@ -164,7 +164,7 @@ os.execute(&#34;input mouse swipe x1 y1 x2 y2&#34;)--滑动，x1，y1为滑动�
 ```
 os.execute("input keyboard tap 100 100")
 ```
-如果仍无法滑动可以使用 [touchInputDown、touchInputMove、touchInputUp](http://www.touchsprite.com/helpdoc#/doc?id=2232 "touchInputDown、touchInputMove、touchInputUp") 函数。
+如果仍无法滑动可以使用 [touchInputDown、touchInputMove、touchInputUp](http://www.touchsprite.com/helpdoc#/doc?id=2232 "touchInputDown、touchInputMove、touchInputUp")  函数。
 
 **注意事项：**
 - 需要注意的是在使用 `touchDown`、`touchMove`、`touchUp` 函数时，中间一定要插入一定的延时，建议大于 20 毫秒，否则可能会出现点击无效等异常情况。
