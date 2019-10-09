@@ -3,17 +3,17 @@
 ### 函数功能：通过按下、抬起、移动动作发送触摸事件。
 ### 函数方法
 
-### touchDown(index , x , y);
-### touchMove(index , x,  y);
-### touchUp(index , x , y);
+### touchDown(i, x,y);
+### touchMove(in,x,y);
+### touchUp(i,x,y);
 
 返回值：无
 
 |参数|选/必填|类型|说明|
 |:----:|:----:|:----:|:----|
-|index|选填|number|手指序号（可省略）|
-|x|number|必填|屏幕横坐标|
-|y|number|必填|屏幕纵坐标|
+|it|选填|number|手指序号（可省略）|
+|x|必填|number|屏幕横坐标|
+|y|必填|number|屏幕纵坐标|
 
 **脚本实例：**
 
@@ -169,4 +169,4 @@ os.execute("input keyboard tap 100 100")
 - 需要注意的是在使用 `touchDown`、`touchMove`、`touchUp` 函数时，中间一定要插入一定的延时，建议大于 20 毫秒，否则可能会出现点击无效等异常情况。
 - 使用滑动函数时，新手常犯的错误就是两点之间滑动距离过大，请注意`touchDown`、`touchMove` 的坐标间隔不宜超过 50 像素。
 - 非多点触控可省略手指 id。
-- 新手使用点击、随机点击、直线或角度滑动等相关函数请参考[函数扩展库](http://www.touchsprite.com/helpdoc#/doc?id=476 "函数扩展库")。
+- 新手使用点击、随机点击、直线或角度滑动等相关函数请参考[函数扩展库](http://www.touchsprite.com/helpdoc#/doc?id=476 "函数扩展库")。____
