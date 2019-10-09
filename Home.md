@@ -3,15 +3,15 @@
 ### 函数功能：通过按下、抬起、移动动作发送触摸事件。
 ### 函数方法
 
-### touchDown(i, x,y);
-### touchMove(in,x,y);
-### touchUp(i,x,y);
+### touchDown(index, x,y);
+### touchMove(index,x,y);
+### touchUp(index,x,y);
 
 返回值：无
 
 |参数|选/必填|类型|说明|
 |:----:|:----:|:----:|:----|
-|it|选填|number|手指序号（可省略）|
+|index|选填|number|手指序号（可省略）|
 |x|必填|number|屏幕横坐标|
 |y|必填|number|屏幕纵坐标|
 
