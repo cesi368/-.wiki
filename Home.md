@@ -1,9 +1,12 @@
-**函数名称：触摸按下、抬起、移动
-函数功能：通过按下、抬起、移动动作发送触摸事件。
-函数方法**
-touchDown(index , x , y);
-touchMove(index , x,  y);
-touchUp(index , x , y);
+### 函数名称：触摸按下、抬起、移动
+
+### 函数功能：通过按下、抬起、移动动作发送触摸事件。
+### 函数方法
+
+### touchDown(index , x , y);
+### touchMove(index , x,  y);
+### touchUp(index , x , y);
+
 返回值：无
 
 |参数|选/必填|类型|说明|
@@ -13,8 +16,9 @@ touchUp(index , x , y);
 |y|number|必填|屏幕纵坐标|
 
 **脚本实例：**
+
 快速划动
-```lua
+```
 --在坐标 (150, 550)按下
 touchDown(150, 550);	
 mSleep(30);
@@ -26,7 +30,7 @@ touchUp(150, 600);
 ```
 
 连续划动
-```lua
+```
 --在坐标 (150, 550) 按下
 touchDown(150, 550);
 --使用 for 循环从起始点连续横向移动到终止点
@@ -40,7 +44,7 @@ touchUp(150 + 200, 550);
 ```
 精准滑动
 方法一：
-```lua
+```
 --精准滑动的原理就是通过向滑动方向的垂直线方向移动 1 像素来终止滑动惯性
 --简单的垂直精准滑动
 touchDown(200,1000)
@@ -54,7 +58,7 @@ touchMove(201, 500)
 mSleep(10)
 ```
 方法二：
-```lua
+```
 --使用 v1.2.7 版本 TSLib 新增的 touch() 函数进行滑动
 require("TSLib")
 touch():Step(50):on(200,1000):move(200,500):off()
@@ -62,7 +66,7 @@ touch():Step(50):on(200,1000):move(200,500):off()
 ```
 
 多点触控
-```lua
+```
 touchDown(1, 200, 400);	            --手指 1 在坐标 (200, 400) 按下
 touchDown(2, 300, 500);	            --手指 2 在坐标 (300, 500) 按下
 mSleep(50);
@@ -75,7 +79,7 @@ touchUp(1, 200 - 100, 400 - 100);	--抬起手指 1
 touchUp(2, 300 + 100, 500 + 100);   --抬起手指 2
 ```
 封装一个点击函数
-```lua
+```
 function click(x, y)
     touchDown(x, y)
     mSleep(30)
@@ -87,7 +91,7 @@ click(100, 200) --点击坐标 100,200 位置
 ```
 
 方形渐开线
-```lua
+```
 init(1)
 mSleep(1000)
 
@@ -114,7 +118,7 @@ end
 touchUp(x, y)
 ```
 圆形渐开线
-```lua
+```
 init(1)
 mSleep(1000)
 
@@ -156,7 +160,7 @@ os.execute(&#34;input mouse swipe x1 y1 x2 y2&#34;)--滑动，x1，y1为滑动�
       touchscreen  
       gamepad  
 示例代码： 
-```lua
+```
 os.execute("input keyboard tap 100 100")
 ```
 如果仍无法滑动可以使用 [touchInputDown、touchInputMove、touchInputUp](http://www.touchsprite.com/helpdoc#/doc?id=2232 "touchInputDown、touchInputMove、touchInputUp") 函数。
@@ -166,4 +170,3 @@ os.execute("input keyboard tap 100 100")
 - 使用滑动函数时，新手常犯的错误就是两点之间滑动距离过大，请注意`touchDown`、`touchMove` 的坐标间隔不宜超过 50 像素。
 - 非多点触控可省略手指 id。
 - 新手使用点击、随机点击、直线或角度滑动等相关函数请参考[函数扩展库](http://www.touchsprite.com/helpdoc#/doc?id=476 "函数扩展库")。
- (({(({}))}))
