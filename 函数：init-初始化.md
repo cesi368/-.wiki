@@ -35,4 +35,4 @@ init(2);	                --iOS 设备以当前应用 Home 键在左边初始化�
 **Bundle ID 的获取方法** 
 - 在触动精灵客户端的 **更多 -> 应用 ID 查询** 中能查看到应用程序的 Bundle ID；
 - iOS 使用 iFile、PP助手等软件可查看应用文件夹下的 Info.plist，其中的 CFBundleIdentifier 即为该应用的 Bundle ID。
-- 使用 [frontAppBid 函数](http://www.touchsprite.com/helpdoc#/doc?id=76 "frontAppBid 函数")，前台运行要获取 Bundle ID 的应用，运行此函数并用 dialog、toast、nLog 函数显示返回值。
+- 使用 frontAppBid 函数要获取 Bundle ID 的应用，运行此函数并用 dialog、toast、nLog 函数显示返回值。
