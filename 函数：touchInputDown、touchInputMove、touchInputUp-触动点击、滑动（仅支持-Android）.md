@@ -4,6 +4,7 @@
 
 **支持版本：引擎版本 Android v3.1.0 及其以上**
 **函数方法**
+
 touchInputDown(index , x , y);
 touchInputMove(index , x,  y);
 touchInputUp(index , x , y);
